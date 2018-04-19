@@ -19,6 +19,7 @@ Q:  “Access denied” while claiming interface with Webusb on chrome ?
 A: https://stackoverflow.com/questions/46179569/smartcard-reader-access-denied-while-claiming-interface-with-webusb-on-chrome/46186495#46186495 Remove Driver Use only WINUSB.sys
 
 Q: I use device.claimInterface(2)) got Error ?
+
 A: you must console device.configuartion 
   
 
