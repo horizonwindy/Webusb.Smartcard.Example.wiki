@@ -11,6 +11,7 @@ browser & device & tools
 --- Comming Soon---
 
 Problem Found 
+
 Q: navigator.usb.requestDevice  is not undefined ? 
      
 A: https://stackoverflow.com/questions/40908927/trouble-enabling-webusb-in-chrome OR Update Your Google Chrome
