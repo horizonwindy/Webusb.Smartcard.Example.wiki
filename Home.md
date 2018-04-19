@@ -1,9 +1,6 @@
 ## # Welcome to Webusb.Smartcard.Example wiki!
 
-## tools 
- * Google Chrome 65.0.3325.181
- * Au6540 Smart Card Reader
- * wireshark
+
 
 # WebUSB API
   Read first https://developers.google.com/web/updates/2016/03/access-usb-devices-on-the-web
@@ -31,6 +28,11 @@ Q: I use device.claimInterface(2)) got Error ?
 
 A: you must console device.configuartion 
   
+
+## tools 
+ * Google Chrome 65.0.3325.181
+ * Au6540 Smart Card Reader
+ * wireshark
 
 
 ## Reference
