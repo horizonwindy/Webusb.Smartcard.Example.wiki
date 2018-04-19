@@ -1,6 +1,6 @@
-# Welcome to the Webusb.Smartcard.Example wiki!
+## # Welcome to Webusb.Smartcard.Example wiki!
 
-## browser & device & tools 
+## tools 
  * Google Chrome 65.0.3325.181
  * Au6540 Smart Card Reader
  * wireshark
