@@ -1,6 +1,6 @@
-Welcome to the Webusb.Smartcard.Example wiki!
+# Welcome to the Webusb.Smartcard.Example wiki!
 
-browser & device & tools 
+## browser & device & tools 
  * Google Chrome 65.0.3325.181
  * Au6540 Smart Card Reader
  * wireshark
@@ -13,7 +13,7 @@ browser & device & tools
 # USB Connent
 --- Comming Soon---
 
-Problem Found 
+## Problem Found 
 
 Q: navigator.usb.requestDevice  is not undefined ? 
      
@@ -33,7 +33,7 @@ A: you must console device.configuartion
   
 
 
-Reference
+## Reference
 * https://developers.google.com/web/updates/2016/03/access-usb-devices-on-the-web
 * https://ssl.engineering.nyu.edu/blog/2018-01-08-WebUSB
 * https://stackoverflow.com/questions/40908927/trouble-enabling-webusb-in-chrome
