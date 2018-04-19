@@ -31,7 +31,7 @@ A: you must console device.configuartion
 
 ## tools 
  * Google Chrome 65.0.3325.181
- * Au6540 Smart Card Reader
+ * Au9540 Smart Card Reader
  * wireshark
 
 
