@@ -10,6 +10,9 @@ browser & device & tools
 
 --- Comming Soon---
 
+# USB Connent
+--- Comming Soon---
+
 Problem Found 
 
 Q: navigator.usb.requestDevice  is not undefined ? 
