@@ -41,3 +41,4 @@ A: you must console device.configuartion
 * https://stackoverflow.com/questions/40908927/trouble-enabling-webusb-in-chrome
 * https://stackoverflow.com/questions/46179569/smartcard-reader-access-denied-while-claiming-interface-with-webusb-on-chrome/46186495#46186495
 * http://www.usb.org/developers/docs/devclass_docs/DWG_Smart-Card_CCID_Rev110.pdf
+* https://wicg.github.io/webusb/
