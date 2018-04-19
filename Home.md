@@ -7,7 +7,8 @@ browser & device & tools
 
 # WebUSB API
   Read first https://developers.google.com/web/updates/2016/03/access-usb-devices-on-the-web
-  
+
+--- Comming Soon---
 
 Problem Found 
 Q: navigator.usb.requestDevice  is not undefined ? 
