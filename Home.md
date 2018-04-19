@@ -11,7 +11,8 @@ browser & device & tools
 
 Problem Found
   1. Q: navigator.usb.requestDevice  is not undefined ? 
-     A: https://stackoverflow.com/questions/40908927/trouble-enabling-webusb-in-chrome OR Update Your Google Chrome
+     
+A: https://stackoverflow.com/questions/40908927/trouble-enabling-webusb-in-chrome OR Update Your Google Chrome
   2. Q:  “Access denied” while claiming interface with Webusb on chrome ?
      A: https://stackoverflow.com/questions/46179569/smartcard-reader-access-denied-while-claiming-interface-with-webusb-on-chrome/46186495#46186495 Remove Driver Use only WINUSB.sys
   3. Q: I use device.claimInterface(2)) got Error ?
