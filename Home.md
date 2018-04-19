@@ -7,5 +7,5 @@ browser & device & tools
 
 # WebUSB API
   Read first https://developers.google.com/web/updates/2016/03/access-usb-devices-on-the-web
-  1. 
+  
 
